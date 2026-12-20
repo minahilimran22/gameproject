@@ -1,0 +1,17 @@
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\bin\Debug\net48\SpaceShooter.exe.config
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\bin\Debug\net48\SpaceShooter.exe
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\bin\Debug\net48\SpaceShooter.pdb
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.csproj.AssemblyReference.cache
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.AssemblyInfoInputs.cache
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.AssemblyInfo.cs
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.csproj.CoreCompileInputs.cache
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.exe
+C:\Users\Chishty Computer\Downloads\SpaceShooter\SpaceShooter\obj\Debug\net48\SpaceShooter.pdb
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.csproj.AssemblyReference.cache
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.AssemblyInfoInputs.cache
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.AssemblyInfo.cs
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.csproj.CoreCompileInputs.cache
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.exe
+C:\Users\Chishty Computer\Downloads\gameproject\SpaceShooter\obj\Debug\net48\SpaceShooter.pdb
